@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "133957540618",
+    "project_id": "car-spot-finder",
+    "storage_bucket": "car-spot-finder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133957540618:android:9c35596ba010b1fd64f8f3",
+        "android_client_info": {
+          "package_name": "parking.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "133957540618-t151b3qo0q180t889n2p8obd9uknlmv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALoV2-H7m4yQKxhqSVZMBA_6cIfyWQXdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "133957540618-t151b3qo0q180t889n2p8obd9uknlmv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "133957540618-45phjj83889m6tcptdg7n06em1ccnd7i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "parking-app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
